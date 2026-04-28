@@ -1,8 +1,8 @@
 class ClaudeCodeNotifier < Formula
   desc "macOS notifier for Claude Code with a custom icon and IDE click-through"
   homepage "https://github.com/saiso/claude-code-notifier"
-  url "https://github.com/saiso/claude-code-notifier/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "7649cc32e3d51241f1701244c11edefb240b688548b7ae097e083c4d5222be04"
+  url "https://github.com/saiso/claude-code-notifier/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "604303a0d7999685db5d3a97884fe13a38d7f50013b9e824d33a21532e406abc"
   license "MIT"
   head "https://github.com/saiso/claude-code-notifier.git", branch: "main"
 
@@ -39,10 +39,9 @@ class ClaudeCodeNotifier < Formula
                 "command": "open \\"#{opt_libexec}/Claude Code Notifier.app\\" --args \\"返信待ちです\\" \\"\\" \\"idle\\""
               }
             ]
-          }
-        ],
-        "PermissionRequest": [
+          },
           {
+            "matcher": "permission_prompt",
             "hooks": [
               {
                 "type": "command",
