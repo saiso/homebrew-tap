@@ -1,8 +1,8 @@
 class ClaudeCodeNotifier < Formula
   desc "macOS notifier for Claude Code with a custom icon and IDE click-through"
   homepage "https://github.com/saiso/claude-code-notifier"
-  url "https://github.com/saiso/claude-code-notifier/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "1b876dea3f10df7513a29be3aba4c80db573eb5839812c3a1caf69e7c595242e"
+  url "https://github.com/saiso/claude-code-notifier/archive/refs/tags/v1.0.3.tar.gz"
+  sha256 "01cbbf1eddc78acc69980d420d7efedfeeacc13262ac642a468581351628acdc"
   license "MIT"
   head "https://github.com/saiso/claude-code-notifier.git", branch: "main"
 
